@@ -210,7 +210,7 @@
   ],
   "homepage": "https://github.com/decred/decrediton#readme",
   "devDependencies": {
-    "@babel/core": "7.20.2",
+    "@babel/core": "7.29.6",
     "@babel/parser": "7.20.3",
     "@babel/plugin-proposal-decorators": "7.20.2",
     "@babel/plugin-proposal-do-expressions": "7.18.6",
